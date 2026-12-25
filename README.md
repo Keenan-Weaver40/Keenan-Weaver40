@@ -1,16 +1,20 @@
-## Hi there 👋
+# Good morning, I'm Keenan-Weaver40 🚀
 
-<!--
-**Keenan-Weaver40/Keenan-Weaver40** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First, solve the problem. Then write the code. Researcher.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Ukrainian & Hungarian speaker
+- 📚 Learning C# and Java
+- 🔨 Building a local-first app
+- 🌱 Learning Romanian and Korean
+- 🗣️ Speaks Italian, English & a bit of Finnish
+- 📍 Based in Israel
+- `TypeScript`
+- `PHP`
+- `TypeScript & Next.js`
+- `C#`
+- `Go`
+- `Python & Django`
+- `Python & Flask`
+- Loves open source and camping
+- Happiest with a coffee and a blank page
+- ⚡ I still keep a TODO.txt.
